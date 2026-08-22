@@ -1,0 +1,28 @@
+{
+  "name": "office-attendance-backend",
+  "version": "1.0.0",
+  "type": "commonjs",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "init-db": "node -e \"require('./src/scripts/initDb').run()\"",
+    "patch-db": "node -e \"require('./src/scripts/patchDb').run()\"",
+    "create-admin": "node src/scripts/createAdmin.js",
+    "recompute": "node src/jobs/dailyAggregation.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "exceljs": "^4.4.0",
+    "express": "^4.19.2",
+    "jsonwebtoken": "^9.0.2",
+    "node-cron": "^3.0.3",
+    "pdfkit": "^0.15.0",
+    "pg": "^8.12.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  }
+}
