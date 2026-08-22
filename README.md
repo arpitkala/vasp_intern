@@ -126,6 +126,3 @@ node -e "console.log(require('bcrypt').hashSync('yourNewPassword', 10))"
 
 ---
 
-## License
-
-Internal / proprietary — not for external distribution.
